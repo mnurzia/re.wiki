@@ -1,4 +1,8 @@
-# `re_ast.c`: the AST
+This regex engine uses an AST to represent the parsed regular expression structure before it is compiled.
+
+The AST is stored in an `re__ast_root` data structure, which holds various other data about the AST, such as character classes, embedded strings, group names, etc.
+
+## Example
 
 Here is what the AST of the regex `a(ABCDE|G)[A-Za-z]+\z.` would look like:
 

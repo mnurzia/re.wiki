@@ -1,5 +1,3 @@
-# `re_prog.c`: program bytecode / instruction format
-
 This regex engine, like most other non-backtracking ones, uses a bytecode representation to run regular expressions.
 
 The program is a flat array of instructions (`re__prog_inst`) stored in the `re__prog` structure.

@@ -1,5 +1,3 @@
-# `re_parse.c`: the parser
-
 The parser originally was a state-based parser. This is ill-suited for the regular expression syntax, for multiple reasons:
 
 - Regex grammar is really complex. Representing complex grammars with a state machine creates a huge number of confusingly-named states that are hard to decipher
