@@ -11,7 +11,7 @@
     ]
   },
   "separator": ":-",
-  "linkTemplate": "./%s",
+  "linkTemplate": "https://www.github.com/mnurzia/re/wiki/%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
   "menuOnly": true
