@@ -1,4 +1,5 @@
   * [Home](https://www.github.com/mnurzia/re/wiki/Home)
+  * [Syntax](https://www.github.com/mnurzia/re/wiki/Syntax)
   * [Architecture](https://www.github.com/mnurzia/re/wiki/Architecture)
     * [re_ast.c](https://www.github.com/mnurzia/re/wiki/Architecture%3A-re_ast.c)
     * [re_parse.c](https://www.github.com/mnurzia/re/wiki/Architecture%3A-re_parse.c)
